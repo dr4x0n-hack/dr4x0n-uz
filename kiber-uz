@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>dr4x0n — Kiber Xavfsizlik Blogi</title>
+  <meta name="description" content="Hacker uslubidagi blog / portfolio sahifa" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root{
+      --bg:#121212; --panel:#262626; --muted:#9aa0a6; --accent:#00ff9f; --glass: rgba(255,255,255,0.03);
+      --card-radius:14px; --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, monospace;background:#0e0e0e;color:#e6eef0}
+
+    .container{max-width:var(--max-width);margin:28px auto;display:grid;grid-template-columns:280px 1fr 320px;gap:26px;padding:0 18px}
+
+    .sidebar{background:var(--panel);padding:22px;border-radius:16px;position:sticky;top:22px;height:calc(100vh - 44px);overflow:auto}
+    .avatar{width:84px;height:84px;border-radius:50%;overflow:hidden;border:3px solid rgba(255,255,255,0.04);margin-bottom:14px}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    .handle{font-weight:700;font-size:18px;margin-bottom:6px}
+    .sub{color:var(--muted);font-size:13px;margin-bottom:14px}
+    .socials{display:flex;gap:10px;margin-bottom:16px}
+    .socials a{display:inline-flex;width:36px;height:36px;align-items:center;justify-content:center;border-radius:10px;background:var(--glass);color:var(--muted);text-decoration:none}
+    nav{display:flex;flex-direction:column;gap:8px}
+    nav a{display:flex;gap:12px;align-items:center;padding:10px;border-radius:10px;color:var(--muted);text-decoration:none}
+    nav a.active{background:linear-gradient(90deg, rgba(0,255,159,0.06), rgba(0,255,159,0.02));color:var(--accent);}
+
+    .main{display:flex;flex-direction:column;gap:22px}
+    .post{background:var(--panel);padding:22px;border-radius:var(--card-radius);box-shadow:0 6px 18px rgba(0,0,0,0.35)}
+    .tag{display:inline-block;padding:6px 10px;border-radius:10px;font-size:13px;background:rgba(255,255,255,0.03);color:var(--muted);margin-bottom:12px}
+    .title{font-size:22px;margin:8px 0 10px}
+    .meta{display:flex;gap:14px;color:var(--muted);font-size:13px}
+
+    .right{background:var(--panel);padding:22px;border-radius:16px;position:sticky;top:22px;height:calc(100vh - 44px);overflow:auto}
+    .search{display:flex;gap:8px}
+    .search input{flex:1;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit}
+
+    .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+    .badge{padding:8px 12px;border-radius:10px;background:rgba(255,255,255,0.02);color:var(--muted);font-size:13px}
+
+    footer{max-width:var(--max-width);margin:22px auto;color:var(--muted);text-align:center}
+
+    .glow{box-shadow:0 0 24px rgba(0,255,159,0.06), inset 0 1px 0 rgba(255,255,255,0.02)}
+    @media (max-width:1000px){.container{grid-template-columns:1fr;padding:12px} .sidebar,.right{position:relative;height:auto}}
+
+    pre{background:#0b0b0b;padding:14px;border-radius:10px;font-family:monospace;color:#c7f8e6;overflow:auto}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="avatar"><img src="/assets/dr4x0n-avatar.png" alt="avatar"></div>
+      <div class="handle">dr4x0n_uz</div>
+      <div class="sub">H@cking Th3 Fu1ure</div>
+      <div class="socials">
+        <a href="https://t.me/dr4x0n_uz" title="Telegram"><i class="fab fa-telegram"></i></a>
+        <a href="https://www.youtube.com/@dr4x0n_uz" title="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.instagram.com/dr4x0n_uz/" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://github.com/dr4x0n-uz" title="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+      <nav>
+        <a class="active"><i class="fa fa-home"></i> Bosh sahifa</a>
+        <a><i class="fa fa-user"></i> Men haqimda</a>
+        <a><i class="fa fa-archive"></i> Arxivlar</a>
+        <a><i class="fa fa-link"></i> Havolalar</a>
+        <a><i class="fa fa-search"></i> Qidiruv</a>
+        <a><i class="fa fa-map-marker-alt"></i> Safarlar</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <article class="post glow">
+        <span class="tag">CTF</span>
+        <h2 class="title">CDUCTF 2025 Ezfastapi</h2>
+        <div class="meta"><span>4-noyabr, 2025</span><span>· 2 daqiqa o‘qish</span></div>
+        <p style="margin-top:12px;color:var(--muted)">Bu yerda o‘z CTF yozuvlaringizni, tajribangizni va tahlillarni joylashtiring.</p>
+      </article>
+
+      <article class="post">
+        <span class="tag">Javasec</span>
+        <h2 class="title">Resin tizimidagi zaiflik tahlili</h2>
+        <div class="meta"><span>4-noyabr, 2025</span><span>· 10 daqiqa o‘qish</span></div>
+        <p style="margin-top:12px;color:var(--muted)">Bu postda exploit va zaiflik tahlili haqida yozish mumkin.</p>
+      </article>
+
+      <article class="post">
+        <span class="tag">CTF</span>
+        <h2 class="title">9-XCTF Final tahlili</h2>
+        <div class="meta"><span>30-oktabr, 2025</span><span>· 26 daqiqa o‘qish</span></div>
+        <p style="margin-top:12px;color:var(--muted)">Final bosqichdagi topshiriqlar haqida qisqacha yozuv.</p>
+      </article>
+    </main>
+
+    <aside class="right">
+      <div class="search"><input placeholder="Qidiruv..." /></div>
+      <h4 style="margin:12px 0 8px;color:var(--muted)">ARXIV</h4>
+      <div class="badges"><div class="badge">2025</div><div class="badge">2024</div></div>
+
+      <h4 style="margin:18px 0 8px;color:var(--muted)">KATEGORIYALAR</h4>
+      <div class="badges"><div class="badge">CTF</div><div class="badge">Tahlil</div><div class="badge">Kiber xavfsizlik</div></div>
+
+      <h4 style="margin:18px 0 8px;color:var(--muted)">Teglar</h4>
+      <div class="badges"><div class="badge">PHP</div><div class="badge">MySQL</div><div class="badge">SSTI</div><div class="badge">Flask</div><div class="badge">Go</div></div>
+
+      <div style="margin-top:20px">
+        <pre>git clone https://github.com/FOYDALANUVCHI/REPO.git
+index.html faylini oching va GitHub Pages’ga joylang.</pre>
+      </div>
+    </aside>
+  </div>
+
+  <footer>© <span id="year"></span> dr4x0n — Kiber xavfsizlik blogi</footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
